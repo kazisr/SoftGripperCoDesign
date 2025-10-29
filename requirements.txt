@@ -1,0 +1,7 @@
+shapely>=2.0
+trimesh>=4.0
+numpy>=1.21
+matplotlib>=3.5
+pandas
+pytorch>=2.0
+# Isaac Sim/Gym: Install separately via NVIDIA Omniverse
